@@ -1,7 +1,7 @@
 name: Update data
 on:
   schedule:
-    - cron: '0 10-22/1 * * *'
+    - cron: '53 2,14,20 * * *'
   workflow_dispatch:
 
 jobs:
