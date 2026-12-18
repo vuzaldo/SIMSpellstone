@@ -87353,13 +87353,198 @@ var CARDS = {
 		}
 	},
 	"4119": {
+		"attack": 4,
+		"card_type": "2",
+		"cost": 0,
+		"desc": "Blood donations are mandatory. Side effects may vary.",
+		"health": 18,
+		"hidden_until": "1798736400000",
+		"id": "4119",
+		"maxLevel": 10,
+		"name": "Aedes, the Blood Tax",
+		"picture": "Giant_Mosquito_B",
+		"rarity": 4,
+		"set": "5000",
+		"shard_card": 1,
+		"skill": [
+			{
+				"id": "leech",
+				"x": 8
+			},
+			{
+				"id": "venom",
+				"x": 2
+			}
+		],
+		"sub_type": [
+			"13"
+		],
+		"type": "3",
+		"upgrades": {
+			"2": {
+				"health": 19,
+				"skill": [
+					{
+						"id": "leech",
+						"x": 9
+					},
+					{
+						"id": "venom",
+						"x": 2
+					}
+				]
+			},
+			"3": {
+				"skill": [
+					{
+						"id": "poisonstrike",
+						"x": 1
+					},
+					{
+						"id": "leech",
+						"x": 10
+					},
+					{
+						"id": "venom",
+						"x": 3
+					}
+				]
+			},
+			"4": {
+				"health": 20,
+				"skill": [
+					{
+						"id": "poisonstrike",
+						"x": 1
+					},
+					{
+						"id": "leech",
+						"x": 11
+					},
+					{
+						"id": "venom",
+						"x": 3
+					}
+				]
+			},
+			"5": {
+				"attack": 5,
+				"skill": [
+					{
+						"all": "1",
+						"id": "poisonstrike",
+						"x": 1
+					},
+					{
+						"id": "leech",
+						"x": 12
+					},
+					{
+						"id": "venom",
+						"x": 3
+					}
+				]
+			},
+			"6": {
+				"health": 21,
+				"skill": [
+					{
+						"all": "1",
+						"id": "poisonstrike",
+						"x": 1
+					},
+					{
+						"id": "leech",
+						"x": 13
+					},
+					{
+						"id": "venom",
+						"x": 3
+					}
+				]
+			},
+			"7": {
+				"skill": [
+					{
+						"all": "1",
+						"id": "poisonstrike",
+						"x": 1
+					},
+					{
+						"id": "leech",
+						"x": 14
+					},
+					{
+						"id": "venom",
+						"x": 4
+					}
+				]
+			},
+			"8": {
+				"skill": [
+					{
+						"all": "1",
+						"id": "poisonstrike",
+						"x": 2
+					},
+					{
+						"id": "leech",
+						"x": 15
+					},
+					{
+						"id": "venom",
+						"x": 4
+					}
+				]
+			},
+			"9": {
+				"attack": 6,
+				"health": 22,
+				"skill": [
+					{
+						"all": "1",
+						"id": "poisonstrike",
+						"x": 2
+					},
+					{
+						"id": "leech",
+						"x": 16
+					},
+					{
+						"id": "venom",
+						"x": 4
+					}
+				]
+			},
+			"10": {
+				"attack": 6,
+				"health": 22,
+				"skill": [
+					{
+						"all": "1",
+						"id": "poisonstrike",
+						"x": 2
+					},
+					{
+						"id": "leech",
+						"x": 18
+					},
+					{
+						"id": "venom",
+						"x": 5
+					}
+				]
+			}
+		}
+	},
+	"4120": {
 		"attack": 1,
 		"card_type": "2",
 		"cost": 1,
 		"desc": "Placeholder for next champion.",
 		"health": 1,
-		"hidden_until": "1798736400000",
-		"id": "4119",
+		"hidden_until": "1801155600000",
+		"id": "4120",
 		"maxLevel": 10,
 		"name": "Placeholder Champion",
 		"picture": "Dust_Mite",
@@ -87368,7 +87553,7 @@ var CARDS = {
 		"shard_card": 1,
 		"skill": [],
 		"sub_type": [
-			"13"
+			"10"
 		],
 		"type": "0",
 		"upgrades": {

@@ -20237,8 +20237,8 @@
       <!-- Vasile, the Night Duke -->
       <card id="7249" />
       <!-- Nullhammer -->
-      <card id="7165" />
-      <!-- Raging Irontusk -->
+      <card id="7185" />
+      <!-- Raging Tidalsaur -->
       <card id="6271" />
       <!-- Walker Frototype -->
       <card id="5156" />
@@ -20305,8 +20305,8 @@
       <!-- Latest Champion -->
       <card id="2036" />
       <!-- Narix, Dragon Whelp -->
-      <card id="4105" />
-      <!-- Frostbite, Winter's End -->
+      <card id="4079" />
+      <!-- Yanlong, the Matron -->
       <card id="7282" />
       <!-- Egg Keeper -->
       <card id="7217" />
@@ -20329,6 +20329,47 @@
       <!-- Blazekin Dragon -->
       <card id="1040" />
       <!-- Storm Dragon -->
+    </deck>
+  </mission>
+  <!-- Event 150: ComDev Insect - Frigore -->
+  <mission>
+    <id>10150</id>
+    <name>Frigore</name>
+    <energy>60</energy>
+    <desc>Tip: Invest Snowdust in Frigore Relics to power up your cards.</desc>
+    <commander id="432" />
+    <!-- Crazed Insect -->
+    <deck>
+      <card id="4003" />
+      <!-- Lev, Celebrated Hero -->
+      <card id="4119" />
+      <!-- Latest Champion -->
+      <card id="7628" />
+      <!-- Ungoliant, Poisonous Terror -->
+      <card id="6622" />
+      <!-- Nophora, the Hoarder -->
+      <card id="5622" />
+      <!-- Duchess Pollutarax -->
+      <card id="4503" />
+      <!-- Acheron, the Retaliator -->
+      <card id="4106" />
+      <!-- Valzombi, the Same Bug -->
+      <card id="4086" />
+      <!-- The Barfis Brothers -->
+      <card id="4060" />
+      <!-- Yaritza -->
+      <card id="7130" />
+      <!-- Fluttering Stinger -->
+      <card id="6197" />
+      <!-- Monarch Scorcher -->
+      <card id="6186" />
+      <!-- Millidrake Regent -->
+      <card id="5307" />
+      <!-- Frost Drakefly -->
+      <card id="5241" />
+      <!-- Odd Rider -->
+      <card id="2210" />
+      <!-- Wyvermin -->
     </deck>
   </mission>
 </root>

@@ -12578,6 +12578,90 @@
   <!-- = START (9000-) Consolidated Classic Nodes = -->
   <!-- ============================================ -->
   <campaign>
+    <id>9110</id>
+    <name>Beetleton Bunker</name>
+    <campaign_req id="24" level="1" />
+    <location_id>10</location_id>
+    <x>470</x>
+    <y>200</y>
+    <combatBG>CombatBGVoid</combatBG>
+    <missions>
+      <mission_id>5624</mission_id>
+      <mission_id>5625</mission_id>
+      <mission_id>5626</mission_id>
+      <mission_id>5627</mission_id>
+      <mission_id>5628</mission_id>
+      <mission_id>5629</mission_id>
+      <mission_id>5630</mission_id>
+      <mission_id>5631</mission_id>
+      <mission_id>5632</mission_id>
+      <mission_id>5633</mission_id>
+      <mission_id>5634</mission_id>
+      <mission_id>5635</mission_id>
+      <mission_id>5636</mission_id>
+      <mission_id>5637</mission_id>
+      <mission_id>5638</mission_id>
+      <mission_id>5639</mission_id>
+      <mission_id>5640</mission_id>
+      <mission_id>5641</mission_id>
+      <mission_id>5642</mission_id>
+      <mission_id>5643</mission_id>
+      <mission_id>5644</mission_id>
+      <mission_id>5645</mission_id>
+      <mission_id>5646</mission_id>
+      <mission_id>5647</mission_id>
+      <mission_id>5648</mission_id>
+      <mission_id>5649</mission_id>
+      <mission_id>5650</mission_id>
+      <mission_id>5651</mission_id>
+      <mission_id>5652</mission_id>
+      <mission_id>5653</mission_id>
+      <mission_id>3654</mission_id>
+      <mission_id>3655</mission_id>
+      <mission_id>3656</mission_id>
+      <mission_id>3657</mission_id>
+      <mission_id>3658</mission_id>
+      <mission_id>3659</mission_id>
+      <mission_id>3660</mission_id>
+      <mission_id>3661</mission_id>
+      <mission_id>3662</mission_id>
+      <mission_id>3663</mission_id>
+      <mission_id>3664</mission_id>
+      <mission_id>3665</mission_id>
+      <mission_id>3666</mission_id>
+      <mission_id>3667</mission_id>
+      <mission_id>3668</mission_id>
+      <mission_id>3669</mission_id>
+      <mission_id>3670</mission_id>
+      <mission_id>3671</mission_id>
+      <mission_id>3672</mission_id>
+      <mission_id>3673</mission_id>
+      <mission_id>3674</mission_id>
+      <mission_id>3675</mission_id>
+      <mission_id>3676</mission_id>
+      <mission_id>3677</mission_id>
+      <mission_id>3678</mission_id>
+    </missions>
+    <rewards>
+      <item level="1" id="1011" number="100" />
+      <!-- Gold -->
+      <item level="2" id="553" number="2" />
+      <!-- Tribe 1 Epic Packs -->
+      <item level="3" id="551" number="2" />
+      <!-- Tribe 2 Epic Packs -->
+      <card level="4" id="2051" />
+      <!-- Map Legendary -->
+      <card level="5" id="2051" />
+      <!-- Map Legendary -->
+      <card level="6" id="12051" />
+      <!-- Dual Map Legendary -->
+      <item level="7" id="2531" number="1" />
+      <!-- Inventory Expansion -->
+    </rewards>
+    <find_item id="3056" drop_per_energy="0.5" />
+    <find_item id="2527" drop_per_energy="0.01" />
+  </campaign>
+  <campaign>
     <id>9111</id>
     <name>Pharos Temple</name>
     <campaign_req id="24" level="1" />
@@ -12655,8 +12739,8 @@
       <!-- Map Legendary -->
       <card level="6" id="12106" />
       <!-- Dual Map Legendary -->
-      <item level="7" id="2508" number="1" />
-      <!-- Deck Slot -->
+      <item level="7" id="2531" number="1" />
+      <!-- Inventory Expansion -->
     </rewards>
     <find_item id="3059" drop_per_energy="0.5" />
     <find_item id="2527" drop_per_energy="0.01" />
@@ -15513,5 +15597,42 @@
     </rewards>
     <find_item id="3053" drop_per_energy="1" />
     <find_item id="104501" drop_per_energy="0.01" min="1" max="4" />
+  </campaign>
+  <!-- Event 150: ComDev Insect - Frigore -->
+  <campaign>
+    <id>10150</id>
+    <name>Alyel Back in Time</name>
+    <event_only>1</event_only>
+    <hidden>1</hidden>
+    <icon id="energy_refill" bundle="30" />
+    <battleground_id>2124</battleground_id>
+    <location_id>8</location_id>
+    <show_level>1</show_level>
+    <show_ranking>1</show_ranking>
+    <type>2</type>
+    <x>100</x>
+    <y>440</y>
+    <combatBG>CombatBGVoid</combatBG>
+    <missions>
+      <mission_id>10150</mission_id>
+    </missions>
+    <rewards>
+      <item level="1" id="28260" number="300" />
+      <!-- Super Flask -->
+      <item level="2" id="4013" number="4" />
+      <!-- Legendary Rune Sliver -->
+      <card level="3" id="20513" />
+      <!-- Arcane Motherlode -->
+      <item level="4" id="28260" number="300" />
+      <!-- Super Flask -->
+      <item level="5" id="20" number="6" />
+      <!-- Arena Trophy -->
+      <item level="6" id="529" number="4" />
+      <!-- Massive Runecrafter Chest -->
+      <item level="7" id="104119" number="100" />
+      <!-- New Reward Champion -->
+    </rewards>
+    <find_item id="3049" drop_per_energy="1" />
+    <find_item id="104502" drop_per_energy="0.01" min="1" max="4" />
   </campaign>
 </root>

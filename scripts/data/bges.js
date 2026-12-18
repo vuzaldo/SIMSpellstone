@@ -4392,6 +4392,38 @@ var BATTLEGROUNDS = {
 		"id": "210",
 		"name": "Hexbolt Obituary"
 	},
+	"211": {
+		"desc": "All Insects gain extra Health and Swarm equal to 15% of their base Health, while also gaining Siphon equal to their base Attack. In addition, all cards with Poisonhide have it evolved to Taunt.",
+		"effect": [
+			{
+				"base": "health",
+				"effect_type": "scale_health",
+				"mult": 0.15,
+				"y": "13"
+			},
+			{
+				"base": "health",
+				"effect_type": "add_skill",
+				"id": "swarm",
+				"mult": 0.15,
+				"y": "13"
+			},
+			{
+				"base": "attack",
+				"effect_type": "add_skill",
+				"id": "leech",
+				"mult": 1,
+				"y": "13"
+			},
+			{
+				"effect_type": "evolve_skill",
+				"id": "counterpoison",
+				"s": "taunt"
+			}
+		],
+		"id": "211",
+		"name": "Intended Behavior"
+	},
 	"501": {
 		"desc": "All enemies start with a Castle Tower card.",
 		"effect": {
@@ -7316,25 +7348,12 @@ var BATTLEGROUNDS = {
 		"name": "New Paradox"
 	},
 	"585": {
-		"desc": "All cards are Hexed by 2. Angels are also Hexed by 3. In addition, all cards with Backlash have it evolved to Armor with the same value.",
+		"desc": "All cards with Poisonhide have it evolved to Taunt.",
 		"effect": [
 			{
-				"all": "1",
-				"effect_type": "skill",
-				"id": "enfeeble",
-				"x": 2
-			},
-			{
-				"all": "1",
-				"effect_type": "skill",
-				"id": "enfeeble",
-				"x": 3,
-				"y": "6"
-			},
-			{
 				"effect_type": "evolve_skill",
-				"id": "backlash",
-				"s": "armored"
+				"id": "counterpoison",
+				"s": "taunt"
 			}
 		],
 		"id": "585",
